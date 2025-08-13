@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+
+@theme {
+    --color-primary: #232323;
+    --color-secondary: #585e63;
+    --color-three: #a58c6f;
+    --color-utama: #262727;
+    --color-button: #54679c;
+    --color-backdropblack: rgba(0, 0, 0.20, 0.30);
+    --color-card-one: #5f666d;
+    --color-card-two: #434649;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer utilities {
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    @apply appearance-none m-0;
+  }
+
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+}
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none; /* IE dan Edge lama */
+    scrollbar-width: none; /* Firefox */
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
+  }
+}
